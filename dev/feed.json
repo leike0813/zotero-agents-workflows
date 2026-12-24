@@ -3,12 +3,12 @@
   "feed_id": "zotero-agents-official-dev",
   "channel": "dev",
   "debug_content": true,
-  "revision": "bffbc3f04bf630bbd458c9f36d7a9783862012a5",
-  "updated_at": "2026-12-24T06:42:23.000Z",
+  "revision": "ef72667b780b77d38e96938ed5d183e73986188d",
+  "updated_at": "2026-12-24T15:26:58.000Z",
   "packages": [
     {
       "id": "zotero-agents-official-workflows",
-      "version": "0.8.10-dev.47",
+      "version": "0.8.10-dev.48",
       "channel": "dev",
       "debug_content": true,
       "content_api": "3.0.0",
@@ -18,13 +18,13 @@
         "zotero": ">=7 <11"
       },
       "artifact": {
-        "path": "packages/zotero-agents-official-workflows-0.8.10-dev.47-dev.zip",
-        "url": "https://github.com/leike0813/zotero-agents-workflows/releases/download/official-workflows-v0.8.10-dev.47/zotero-agents-official-workflows-0.8.10-dev.47-dev.zip",
+        "path": "packages/zotero-agents-official-workflows-0.8.10-dev.48-dev.zip",
+        "url": "https://github.com/leike0813/zotero-agents-workflows/releases/download/official-workflows-v0.8.10-dev.48/zotero-agents-official-workflows-0.8.10-dev.48-dev.zip",
         "mirrors": [
-          "https://gitee.com/leike0813/zotero-agents-workflows/releases/download/official-workflows-v0.8.10-dev.47/zotero-agents-official-workflows-0.8.10-dev.47-dev.zip"
+          "https://gitee.com/leike0813/zotero-agents-workflows/releases/download/official-workflows-v0.8.10-dev.48/zotero-agents-official-workflows-0.8.10-dev.48-dev.zip"
         ],
-        "sha256": "sha256:54f82067a1bf283923d7c2b974d960706498fd28ebbf6f27741cd6b7b8faae12",
-        "size": 5323110
+        "sha256": "sha256:35103993df6eaf578fa13b3048a3b998d41623b97f395642b477c5057a28e7d6",
+        "size": 5323210
       }
     }
   ]
